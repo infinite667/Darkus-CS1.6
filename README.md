@@ -16,21 +16,19 @@
 
 - [About](#about)
 - [Features](#features)
-  - [Aim and combat](#aim-and-combat)
-  - [ESP and visualization](#esp-and-visualization)
-  - [Movement and customization](#movement-and-customization)
 - [Technical specifications](#technical-specifications)
 - [Binary integrity](#binary-integrity)
 - [Project status and support](#project-status-and-support)
 - [Developer](#developer)
 - [License](#license)
 - [Disclaimer](#disclaimer)
-- [Maintainer](#maintainer)
+- [Researcher](#researcher)
+
+---
 
 ---
 
 > A Windows game-modification project for Counter-Strike 1.6 with configurable interface and gameplay features.
-
 
 **Darkus CS1.6 — Counter-Strike 1.6 cheat and game modification project.**
 
@@ -130,6 +128,8 @@ Use only in authorized environments where game modifications are permitted. Do n
 
 Publication must comply with the [GitHub Acceptable Use Policies](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies), applicable third-party licenses and the [Steam Subscriber Agreement](https://store.steampowered.com/subscriber_agreement/). See [RELEASE-CHECKLIST.md](RELEASE-CHECKLIST.md) before distribution. Documentation does not guarantee platform approval.
 
-## Maintainer
+## Researcher
 
-Murat Mehmeti — [infinite667](https://github.com/infinite667).
+**Murat Mehmeti** — [infinite667](https://github.com/infinite667)
+
+[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
