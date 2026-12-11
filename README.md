@@ -1,4 +1,4 @@
-# Darkus CS1.6
+<h1 align="center">Darkus CS1.6</h1>
 
 <div align="center">
 
