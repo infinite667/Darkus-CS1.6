@@ -1,5 +1,7 @@
 # Darkus CS1.6
 
+> A Windows game-modification project for Counter-Strike 1.6 with configurable interface and gameplay features.
+
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?style=flat-square)
 ![Architecture](https://img.shields.io/badge/Architecture-x86-555555?style=flat-square)
 ![Game](https://img.shields.io/badge/Game-Counter--Strike%201.6-purple?style=flat-square)
