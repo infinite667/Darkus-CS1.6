@@ -1,11 +1,36 @@
 # Darkus CS1.6
 
+<div align="center">
+
+![Language: Documentation](https://img.shields.io/badge/Language-Documentation-6B7280?style=flat-square) ![Target: Windows](https://img.shields.io/badge/Target-Windows-0078D6?style=flat-square) ![Project: Game Modification](https://img.shields.io/badge/Project-Game%20Modification-5B6CFF?style=flat-square)
+
+*A Windows game-modification project for Counter-Strike 1.6 with configurable interface and gameplay features.*
+
+**Developed by [Murat Mehmeti — infinite667](https://github.com/infinite667)**
+
+</div>
+
+---
+
+## Table of Contents
+
+- [About](#about)
+- [Features](#features)
+  - [Aim and combat](#aim-and-combat)
+  - [ESP and visualization](#esp-and-visualization)
+  - [Movement and customization](#movement-and-customization)
+- [Technical specifications](#technical-specifications)
+- [Binary integrity](#binary-integrity)
+- [Project status and support](#project-status-and-support)
+- [Developer](#developer)
+- [License](#license)
+- [Disclaimer](#disclaimer)
+- [Maintainer](#maintainer)
+
+---
+
 > A Windows game-modification project for Counter-Strike 1.6 with configurable interface and gameplay features.
 
-![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?style=flat-square)
-![Architecture](https://img.shields.io/badge/Architecture-x86-555555?style=flat-square)
-![Game](https://img.shields.io/badge/Game-Counter--Strike%201.6-purple?style=flat-square)
-![Format](https://img.shields.io/badge/Format-DLL-555555?style=flat-square)
 
 **Darkus CS1.6 — Counter-Strike 1.6 cheat and game modification project.**
 
@@ -104,3 +129,7 @@ See [LICENSE-STATUS.md](LICENSE-STATUS.md) and [Third-party licensing and attrib
 Use only in authorized environments where game modifications are permitted. Do not use this software to gain an unfair advantage in public multiplayer matches or circumvent anti-cheat systems. Unauthorized use may result in game or platform penalties. The binary has not been independently audited; do not execute untrusted software on a production system.
 
 Publication must comply with the [GitHub Acceptable Use Policies](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies), applicable third-party licenses and the [Steam Subscriber Agreement](https://store.steampowered.com/subscriber_agreement/). See [RELEASE-CHECKLIST.md](RELEASE-CHECKLIST.md) before distribution. Documentation does not guarantee platform approval.
+
+## Maintainer
+
+Murat Mehmeti — [infinite667](https://github.com/infinite667).
